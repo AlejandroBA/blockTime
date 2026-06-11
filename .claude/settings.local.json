@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls o:/Ogmios/Mis_documentos/vampa/apps/android/)",
+      "Read(//o/Ogmios/Mis_documentos/vampa/apps/android/**)"
+    ]
+  }
+}

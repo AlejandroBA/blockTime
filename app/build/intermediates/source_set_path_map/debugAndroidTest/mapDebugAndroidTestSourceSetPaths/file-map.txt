@@ -1,0 +1,4 @@
+com.vampa.bloqtime.test.app-androidTest-0 O:\Ogmios\Mis_documentos\vampa\apps\android\bloqtime\app\build\generated\res\resValues\androidTest\debug
+com.vampa.bloqtime.test.app-mergeDebugAndroidTestResources-1 O:\Ogmios\Mis_documentos\vampa\apps\android\bloqtime\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.vampa.bloqtime.test.app-mergeDebugAndroidTestResources-2 O:\Ogmios\Mis_documentos\vampa\apps\android\bloqtime\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.vampa.bloqtime.test.app-debugAndroidTest-3 O:\Ogmios\Mis_documentos\vampa\apps\android\bloqtime\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
